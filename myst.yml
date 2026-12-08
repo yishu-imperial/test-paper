@@ -5,8 +5,16 @@ version: 1
 project:
   # A fresh id, unique in this journal. The Journal checks reject this placeholder.
   # https://scholar.nexus/oaktree-sapling/guide/journal-yml#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: oak-2026-first-test
+  title: A First Test Paper
+  authors:
+    - name:
+        given: Test
+        family: Author
+      roles:
+        - writing - original draft
+  keywords:
+    - test
   github: https://github.com/yishu-imperial/test-paper
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
   # authors:
