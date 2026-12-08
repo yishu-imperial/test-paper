@@ -35,6 +35,10 @@ project:
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
     - bib.bib
+  toc:
+    - file: index.md
+    - file: figure.ipynb
+      hidden: true
   options:
     # Written by `oak bootstrap` and `oak upgrade`.
     # The engine version and the edition this paper belongs to.
